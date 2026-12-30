@@ -1,0 +1,35 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+  color: #202637;
+}
+
+.starter {
+  max-width: 50rem;
+  margin: 15vh auto 0;
+  padding: 0 1.5rem;
+}
+
+.starter p {
+  margin: 0;
+  font-weight: 600;
+  color: #57627a;
+}
+
+.starter h1 {
+  margin: 0.5rem 0 1.5rem;
+  font-size: clamp(2rem, 6vw, 3.5rem);
+  line-height: 1.15;
+}
+
+.starter a {
+  color: #4739c4;
+  text-underline-offset: 0.2em;
+}
